@@ -1,5 +1,7 @@
 # COMPFOR 203 - Project 1
 
+``📍 University of Michigan``
+
 ## Overview
 
 This project compares the speed of a Python loop and NumPy when calculating the sum of squares.
